@@ -1,0 +1,16 @@
+{
+  "voice": "my-MM-NilarNeural",
+  "rate": "+0%",
+  "volume": 100,
+  "enabled": true,
+  "onlyMyanmar": true,
+  "translateToZh": true,
+  "allowPublicTranslationFallback": true,
+  "altClickRead": true,
+  "inspectorX": null,
+  "inspectorY": null,
+  "topMost": true,
+  "engine": "auto",
+  "maxCacheItems": 500,
+  "lastSrtDir": ""
+}

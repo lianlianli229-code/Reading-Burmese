@@ -1,0 +1,15 @@
+{
+  "name": "davinci-myanmar-subtitle-tts",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DaVinci Resolve 缅甸语字幕实时剪贴板朗读工具（Node.js + Windows 原生 WPF 悬浮窗，支持双引擎语音与全局快捷键）",
+  "scripts": {
+    "start": "node src/main.mjs",
+    "test": "node --test test/text-utils.test.mjs test/srt-parser.test.mjs test/mac-bridge.test.mjs",
+    "check-tts": "node test/tts-smoke.mjs"
+  },
+  "dependencies": {
+    "msedge-tts": "^2.1.1"
+  }
+}
